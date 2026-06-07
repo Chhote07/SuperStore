@@ -1,3 +1,4 @@
+[SuperStore Dashboard v1.0.pdf](https://github.com/user-attachments/files/28677751/SuperStore.Dashboard.v1.0.pdf)
 # 📊 SuperStore Sales & Profitability Dashboard
 
 An advanced Power BI dashboard designed to analyze sales performance, profitability, customer behavior, product trends, and market basket insights. The dashboard enables data-driven decision-making through interactive visualizations and advanced analytical techniques.
